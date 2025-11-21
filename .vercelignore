@@ -1,0 +1,8 @@
+node_modules
+.env
+output/*.pdf
+output/*.json
+generate-guides.mjs
+generate-custom-guide.mjs
+test.js
+

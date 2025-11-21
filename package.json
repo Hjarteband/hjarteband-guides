@@ -1,0 +1,33 @@
+{
+  "name": "hjarteband-guides",
+  "version": "1.0.0",
+  "description": "Automatisk PDF-generator för Hjärteband-guider",
+  "main": "generate-guides.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "generate": "node generate-guides.mjs",
+    "deploy": "vercel",
+    "deploy:prod": "vercel --prod",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "hjarteband",
+    "guides",
+    "pdf"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "marked": "^17.0.0",
+    "nodemailer": "^7.0.10",
+    "openai": "^6.9.1",
+    "puppeteer": "^24.30.0"
+  },
+  "devDependencies": {
+    "vercel": "^48.10.5"
+  }
+}

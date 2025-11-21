@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skapa din anpassade guide – Hjärteband</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <h1>💗 Hjärteband</h1>
+      </div>
+      <nav>
+        <a href="index.html">Hem</a>
+        <a href="om.html">Om Hjärteband</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <div class="container">
+        <div class="form-card">
+          <h2>Skapa din anpassade guide</h2>
+          <p class="description">Berätta om ditt barn och få en guide skräddarsydd för er situation. Skickas till din e-post.</p>
+
+          <form id="custom-guide-form">
+            <div class="form-group">
+              <label for="email">Din e-postadress *</label>
+              <input type="email" id="email" name="email" required placeholder="din@email.com">
+              <small style="color: var(--text-gray); font-size: 0.9rem;">Guiden skickas till denna e-postadress</small>
+            </div>
+
+            <div class="form-group">
+              <label for="childAge">Barnets ålder *</label>
+              <select id="childAge" name="childAge" required>
+                <option value="">Välj ålder</option>
+                <option value="2-3 år">2-3 år</option>
+                <option value="3-6 år">3-6 år (Förskoleålder)</option>
+                <option value="6-9 år">6-9 år (Tidig skolålder)</option>
+                <option value="9-12 år">9-12 år (Mellanåldern)</option>
+                <option value="12-16 år">12-16 år (Tonåring)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="challenges">Beskriv utmaningar och beteenden *</label>
+              <textarea id="challenges" name="challenges" required placeholder="T.ex. Barnet har svårt att somna, får utbrott vid övergångar, är osäkert på sig själv..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="desiredOutcome">Vad vill du uppnå? Önskad utveckling/upplevelse *</label>
+              <textarea id="desiredOutcome" name="desiredOutcome" required placeholder="T.ex. Mer trygghet, bättre självkänsla, lugnare övergångar, bättre kommunikation..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label>Livssituation som påverkar *</label>
+              <div class="checkbox-group">
+                <div class="checkbox-item">
+                  <input type="checkbox" id="hasSiblings" name="lifeSituation" value="syskon">
+                  <label for="hasSiblings">Har syskon</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="singleParent" name="lifeSituation" value="ensamstående">
+                  <label for="singleParent">Ensamstående förälder</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="divorced" name="lifeSituation" value="skilsmässa">
+                  <label for="divorced">Skilsmässa/separerade</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="stressful" name="lifeSituation" value="stress">
+                  <label for="stressful">Mycket stress hemma</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="moved" name="lifeSituation" value="flyttat">
+                  <label for="moved">Nyligen flyttat</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="other" name="lifeSituation" value="annat">
+                  <label for="other">Annat</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="additionalInfo">Ytterligare information (valfritt)</label>
+              <textarea id="additionalInfo" name="additionalInfo" placeholder="Något mer du vill tillägga om din familjes situation?"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Skapa min guide (Gratis)</button>
+          </form>
+
+          <div id="success-message" class="success-message" style="display: none;">
+            <h3>✅ Din guide skapas!</h3>
+            <p>Din anpassade guide genereras nu och skickas till din e-post inom några minuter.</p>
+            <p id="guide-id"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Hjärteband. Alla rättigheter förbehållna.</p>
+    </div>
+  </footer>
+
+  <script src="anpassad.js"></script>
+</body>
+</html>
+

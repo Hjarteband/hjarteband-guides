@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "narvaro-och-uppmarksamhet-3-5-ar",
+    "title": "Närvaro och uppmärksamhet med barn 3–5 år",
+    "childAge": "3–5 år",
+    "situation": "Barnet behöver känna sig sedd och närvarande. Du vill bygga djup koppling trots vardagens stress.",
+    "targetParent": "Förälder som vill stärka närvaron och uppmärksamheten med sitt förskolebarn."
+  },
+  {
+    "slug": "ilska-och-kansloreglering-3-5-ar",
+    "title": "Ilska och känsloreglering 3–5 år",
+    "childAge": "3–5 år",
+    "situation": "Barnet får kraftiga utbrott, slår, kastar saker eller skriker när känslorna blir för mycket.",
+    "targetParent": "Förälder som vill hjälpa sitt barn hantera ilska och starka känslor på ett hälsosamt sätt."
+  },
+  {
+    "slug": "blyghet-och-trygghet-5-7-ar",
+    "title": "Blyghet och trygghet 5–7 år",
+    "childAge": "5–7 år",
+    "situation": "Barnet gömmer sig bakom dina ben, vill inte prata med främlingar eller deltaga i gruppaktiviteter.",
+    "targetParent": "Förälder som vill stödja sitt blyga barn att bygga trygghet och självförtroende."
+  },
+  {
+    "slug": "granser-och-respekt-5-7-ar",
+    "title": "Gränser och respekt 5–7 år",
+    "childAge": "5–7 år",
+    "situation": "Barnet bestämmer över andra, lyssnar inte på nej eller testar gränser konstant.",
+    "targetParent": "Förälder som vill lära sitt barn hälsosama gränser och respekt för andra."
+  },
+  {
+    "slug": "mindfulness-och-lugn-7-9-ar",
+    "title": "Mindfulness och lugn 7–9 år",
+    "childAge": "7–9 år",
+    "situation": "Barnet har svårt att sitta still, fokuserar eller känna av sin kropp när de är stressade.",
+    "targetParent": "Förälder som vill introducera mindfulness och lugnande tekniker för sitt barn."
+  },
+  {
+    "slug": "empati-och-forsta-andra-7-9-ar",
+    "title": "Empati och förståelse för andra 7–9 år",
+    "childAge": "7–9 år",
+    "situation": "Barnet har svårt att förstå andras känslor, kan vara hårt mot andra eller saknar empati.",
+    "targetParent": "Förälder som vill träna sitt barns empati och förmåga att förstå andra."
+  },
+  {
+    "slug": "nattning-och-sovproblem-3-7-ar",
+    "title": "Nattning och sömnproblem 3–7 år",
+    "childAge": "3–7 år",
+    "situation": "Barnet vägrar gå och lägga sig, vaknar ofta på natten eller har svårt att sova.",
+    "targetParent": "Förälder som vill skapa trygga sömnrutiner och hjälpa sitt barn att somna."
+  },
+  {
+    "slug": "nervsystem-och-reglering-9-12-ar",
+    "title": "Nervsystem och känsloreglering 9–12 år",
+    "childAge": "9–12 år",
+    "situation": "Barnet överreagerar, har svårt att lugna sig efter stress eller känner sig överväldigad av känslor.",
+    "targetParent": "Förälder som vill hjälpa sitt barn förstå och reglera sitt nervsystem och känslor."
+  },
+  {
+    "slug": "sjalvfortroende-och-sjalvkansla-9-12-ar",
+    "title": "Självförtroende och självkänsla 9–12 år",
+    "childAge": "9–12 år",
+    "situation": "Barnet jämför sig negativt med andra, säger att de är dåliga på allt eller undviker utmaningar.",
+    "targetParent": "Förälder som vill stärka sitt barns självförtroende och självkänsla."
+  }
+]
+  
